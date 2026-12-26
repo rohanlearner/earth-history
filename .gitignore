@@ -1,0 +1,47 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Secrets & local config
+.env
+.env.local
+*.env
+client_secret.json
+yt_token.json
+
+# Pipeline output (large files)
+output/
+logs/
+state.json
+assets/cache/
+assets/voice_samples/
+assets/music/
+
+# Node / Remotion
+remotion/node_modules/
+remotion/.cache/
+remotion/public/render/
+remotion/props.json
+
+# Dashboard
+dashboard/node_modules/
+dashboard/.next/
+dashboard/.env
+dashboard/.env.local
+dashboard/.env*.local
+dashboard/*.tsbuildinfo
+dashboard/next-env.d.ts
+dashboard/.vercel/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Misc stray files
+'
+next
+Path

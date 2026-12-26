@@ -1,0 +1,13 @@
+# Core (required) — all free, no API keys
+edge-tts>=6.1.9        # Microsoft Edge neural TTS (free, no key)
+requests>=2.31.0       # HTTP for image fetching
+Pillow>=10.0.0         # image processing / fallback slides
+
+# Optional — 2.5D parallax motion (pulls PyTorch; needs an NVIDIA GPU).
+# If absent, the pipeline automatically uses Ken Burns motion instead.
+depthflow>=1.0.1
+
+# Optional — only needed if you enable YouTube upload
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
